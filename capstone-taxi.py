@@ -1,5 +1,13 @@
+# pylint: disable=import-error
+
 from pyspark.sql import SparkSession, functions as F # type: ignore
-from pyspark.sql.types import StructType, StructField, IntegerType, DoubleType, StringType, TimestampType # type: ignore
+from pyspark.sql.types import ( # type: ignore
+    StructType,
+    StructField,
+    IntegerType,
+    DoubleType,
+    StringType
+ )
 
 spark = SparkSession.builder.appName("capstone").getOrCreate()
 
